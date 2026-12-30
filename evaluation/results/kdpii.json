@@ -1,0 +1,199 @@
+{
+ "gold": "kdpii_long.jsonl",
+ "docs": 131,
+ "miss_cost": 10.0,
+ "table": [
+  {
+   "threshold": 0.01,
+   "gold": 1215,
+   "masked": 1320,
+   "miss": 16,
+   "wrong": 118,
+   "cost": 278.0
+  },
+  {
+   "threshold": 0.02,
+   "gold": 1215,
+   "masked": 1290,
+   "miss": 20,
+   "wrong": 92,
+   "cost": 292.0
+  },
+  {
+   "threshold": 0.03,
+   "gold": 1215,
+   "masked": 1275,
+   "miss": 21,
+   "wrong": 78,
+   "cost": 288.0
+  },
+  {
+   "threshold": 0.05,
+   "gold": 1215,
+   "masked": 1260,
+   "miss": 26,
+   "wrong": 68,
+   "cost": 328.0
+  },
+  {
+   "threshold": 0.1,
+   "gold": 1215,
+   "masked": 1248,
+   "miss": 29,
+   "wrong": 58,
+   "cost": 348.0
+  },
+  {
+   "threshold": 0.15,
+   "gold": 1215,
+   "masked": 1236,
+   "miss": 31,
+   "wrong": 48,
+   "cost": 358.0
+  },
+  {
+   "threshold": 0.2,
+   "gold": 1215,
+   "masked": 1224,
+   "miss": 35,
+   "wrong": 41,
+   "cost": 391.0
+  },
+  {
+   "threshold": 0.25,
+   "gold": 1215,
+   "masked": 1223,
+   "miss": 35,
+   "wrong": 39,
+   "cost": 389.0
+  },
+  {
+   "threshold": 0.3,
+   "gold": 1215,
+   "masked": 1221,
+   "miss": 35,
+   "wrong": 38,
+   "cost": 388.0
+  },
+  {
+   "threshold": 0.35,
+   "gold": 1215,
+   "masked": 1219,
+   "miss": 36,
+   "wrong": 36,
+   "cost": 396.0
+  },
+  {
+   "threshold": 0.4,
+   "gold": 1215,
+   "masked": 1213,
+   "miss": 40,
+   "wrong": 34,
+   "cost": 434.0
+  },
+  {
+   "threshold": 0.45,
+   "gold": 1215,
+   "masked": 1212,
+   "miss": 40,
+   "wrong": 34,
+   "cost": 434.0
+  },
+  {
+   "threshold": 0.5,
+   "gold": 1215,
+   "masked": 1208,
+   "miss": 41,
+   "wrong": 31,
+   "cost": 441.0
+  },
+  {
+   "threshold": 0.55,
+   "gold": 1215,
+   "masked": 1205,
+   "miss": 43,
+   "wrong": 30,
+   "cost": 460.0
+  },
+  {
+   "threshold": 0.6,
+   "gold": 1215,
+   "masked": 1201,
+   "miss": 46,
+   "wrong": 29,
+   "cost": 489.0
+  },
+  {
+   "threshold": 0.65,
+   "gold": 1215,
+   "masked": 1196,
+   "miss": 50,
+   "wrong": 28,
+   "cost": 528.0
+  },
+  {
+   "threshold": 0.7,
+   "gold": 1215,
+   "masked": 1196,
+   "miss": 51,
+   "wrong": 28,
+   "cost": 538.0
+  },
+  {
+   "threshold": 0.75,
+   "gold": 1215,
+   "masked": 1192,
+   "miss": 53,
+   "wrong": 26,
+   "cost": 556.0
+  },
+  {
+   "threshold": 0.8,
+   "gold": 1215,
+   "masked": 1185,
+   "miss": 57,
+   "wrong": 23,
+   "cost": 593.0
+  },
+  {
+   "threshold": 0.85,
+   "gold": 1215,
+   "masked": 1174,
+   "miss": 64,
+   "wrong": 20,
+   "cost": 660.0
+  },
+  {
+   "threshold": 0.9,
+   "gold": 1215,
+   "masked": 1167,
+   "miss": 74,
+   "wrong": 22,
+   "cost": 762.0
+  },
+  {
+   "threshold": 0.95,
+   "gold": 1215,
+   "masked": 1148,
+   "miss": 91,
+   "wrong": 18,
+   "cost": 928.0
+  },
+  {
+   "threshold": 0.97,
+   "gold": 1215,
+   "masked": 1130,
+   "miss": 110,
+   "wrong": 16,
+   "cost": 1116.0
+  },
+  {
+   "threshold": 0.99,
+   "gold": 1215,
+   "masked": 1089,
+   "miss": 146,
+   "wrong": 11,
+   "cost": 1471.0
+  }
+ ]
+}

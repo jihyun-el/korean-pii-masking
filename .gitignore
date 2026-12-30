@@ -1,0 +1,9 @@
+# 내려받는 것 · 만들어지는 것
+model/
+evaluation/data/
+training/work/
+
+.venv/
+__pycache__/
+*.pyc
+.env

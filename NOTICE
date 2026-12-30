@@ -1,0 +1,16 @@
+korean-pii-masking
+Copyright 2026 우지현 (jihyun-el)
+
+이 저장소의 코드는 Apache License 2.0을 따른다(LICENSE).
+
+모델 가중치 (이 저장소에 없고, pii_masking/download.py가 DeskAssistant 저장소에서 받는다)
+  skt/A.X-Encoder-base(Apache License 2.0)를 파인튜닝하고 8비트로 양자화한 것이다.
+  "SK Telecom" 이름과 로고는 사용하지 않으며, 이 라이선스로 허락되지 않는다.
+
+학습과 평가에 쓴 데이터 (이 저장소에 없고, 각 배포처에서 받는다)
+  KDPII     연세대학교 김한샘 교수 연구실 · TSCIENTIFIC, CC BY 4.0
+            https://zenodo.org/records/10968609, DOI 10.1109/ACCESS.2024.3461804
+  KLUE-NER  KLUE, CC BY-SA 4.0, https://huggingface.co/datasets/klue/klue
+
+라벨 29종의 이름은 Horizon-Labs/pii-redactor-small(Apache License 2.0)을 따른다.
+training/data의 문장 틀은 언어 모델로 만들었고 실제 개인정보가 없다.
